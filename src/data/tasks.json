@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Set up project repository",
+    "description": "Initialize Git repository and create initial project structure",
+    "status": "completed"
+  },
+  {
+    "id": "2",
+    "title": "Design user interface mockups",
+    "description": "Create wireframes and mockups for the main application screens",
+    "status": "in-progress"
+  },
+  {
+    "id": "3",
+    "title": "Implement user authentication",
+    "description": "Add login and registration functionality with JWT tokens",
+    "status": "pending"
+  },
+  {
+    "id": "4",
+    "title": "Write unit tests",
+    "description": "Create comprehensive unit tests for core components",
+    "status": "pending"
+  },
+  {
+    "id": "5",
+    "title": "Set up CI/CD pipeline",
+    "description": "Configure automated testing and deployment workflows",
+    "status": "in-progress"
+  },
+  {
+    "id": "6",
+    "title": "Database schema design",
+    "description": "Design and implement the database structure for the application",
+    "status": "completed"
+  },
+  {
+    "id": "7",
+    "title": "API documentation",
+    "description": "Document all REST API endpoints using OpenAPI specification",
+    "status": "pending"
+  },
+  {
+    "id": "8",
+    "title": "Performance optimization",
+    "description": "Optimize application performance and reduce load times",
+    "status": "cancelled"
+  },
+  {
+    "id": "9",
+    "title": "Mobile responsiveness",
+    "description": "Ensure application works well on mobile devices and tablets",
+    "status": "in-progress"
+  },
+  {
+    "id": "10",
+    "title": "Security audit",
+    "description": "Conduct thorough security review and fix vulnerabilities",
+    "status": "pending"
+  },
+  {
+    "id": "11",
+    "title": "User feedback integration",
+    "description": "Implement feedback collection system and user ratings",
+    "status": "completed"
+  },
+  {
+    "id": "12",
+    "title": "Email notifications",
+    "description": "Set up automated email notifications for important events",
+    "status": "pending"
+  },
+  {
+    "id": "13",
+    "title": "Data backup strategy",
+    "description": "Implement automated backup and recovery procedures",
+    "status": "in-progress"
+  },
+  {
+    "id": "14",
+    "title": "Third-party integrations",
+    "description": "Integrate with external APIs for additional functionality",
+    "status": "cancelled"
+  },
+  {
+    "id": "15",
+    "title": "Accessibility improvements",
+    "description": "Ensure application meets WCAG accessibility standards",
+    "status": "pending"
+  },
+  {
+    "id": "16",
+    "title": "Error logging and monitoring",
+    "description": "Set up comprehensive error tracking and monitoring system",
+    "status": "completed"
+  },
+  {
+    "id": "17",
+    "title": "Cache implementation",
+    "description": "Implement caching strategies to improve application performance",
+    "status": "in-progress"
+  },
+  {
+    "id": "18",
+    "title": "User onboarding flow",
+    "description": "Create guided onboarding experience for new users",
+    "status": "pending"
+  },
+  {
+    "id": "19",
+    "title": "Analytics integration",
+    "description": "Set up user analytics and tracking for business insights",
+    "status": "completed"
+  },
+  {
+    "id": "20",
+    "title": "Production deployment",
+    "description": "Deploy application to production environment with monitoring",
+    "status": "pending"
+  }
+]
